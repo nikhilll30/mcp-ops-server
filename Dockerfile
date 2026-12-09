@@ -1,7 +1,7 @@
 # Production image for mcp-ops-server: the clinic MCP server (no evals, no tests). The wheel
 # also carries mcp_ops_kit, which the server is built on, and the salon example package.
 # Base pinned by digest so a rebuild gets the same OS and Python; bump it deliberately.
-FROM python:3.12-slim@sha256:a6e34c598f2467ed0e9a8d349809fcd8b5c603269512df273a0bb1784edc11b1
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
